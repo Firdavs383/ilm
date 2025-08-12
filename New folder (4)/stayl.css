@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff;
+  flex-wrap: wrap;
+  margin: auto 10px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  color: red;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.address-btn {
+  background: red;
+  color: #fff;
+  padding: 5px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.imgm {
+  border-radius: 5px;
+}
+
+.banner {
+  background: #ffe6e6;
+  text-align: center;
+  padding: 20px;
+}
+
+.banner h1 {
+  color: red;
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.price {
+  color: red;
+  font-weight: bold;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  position: relative;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card h3 {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.card p {
+  color: red;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.card button {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: red;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  padding: 5px 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+}
